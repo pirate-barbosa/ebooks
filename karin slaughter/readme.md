@@ -6,13 +6,13 @@
 - Undone
 - Broken
 - Fallen
-- Criminal
+- [Criminal](https://github.com/pirate-barbosa/ebooks/blob/main/karin%20slaughter/Criminal.epub)
 - Unseen
-- The Kept Woman
+- [The Kept Woman](https://github.com/pirate-barbosa/ebooks/blob/main/karin%20slaughter/The%20Kept%20Woman.epub)
 - The Last Widow
 - The Silent Wife
-- After That Night
-- This Is Why We Lied
+- [After That Night](https://github.com/pirate-barbosa/ebooks/blob/main/karin%20slaughter/After%20That%20Night.epub)
+- [This Is Why We Lied](https://github.com/pirate-barbosa/ebooks/blob/main/karin%20slaughter/This%20is%20Why%20We%20Lied.epub)
 
 ### North Falls Series
 - [We Are All Guilty Here](https://github.com/pirate-barbosa/ebooks/blob/main/karin%20slaughter/We%20Are%20All%20Guilty%20Here.epub)
