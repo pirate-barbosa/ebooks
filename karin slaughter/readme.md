@@ -2,7 +2,7 @@
 
 ### Will Trent Series
 - Triptych
-- Fractured
+- [Fractured](https://github.com/pirate-barbosa/ebooks/blob/main/karin%20slaughter/Fractured.epub)
 - [Undone](https://github.com/pirate-barbosa/ebooks/blob/main/karin%20slaughter/Undone.epub)
 - [Broken](https://github.com/pirate-barbosa/ebooks/blob/main/karin%20slaughter/Broken.epub)
 - [Fallen](https://github.com/pirate-barbosa/ebooks/blob/main/karin%20slaughter/Fallen.epub)
