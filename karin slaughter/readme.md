@@ -10,7 +10,7 @@
 - [Unseen](https://github.com/pirate-barbosa/ebooks/blob/main/karin%20slaughter/Unseen.epub)
 - [The Kept Woman](https://github.com/pirate-barbosa/ebooks/blob/main/karin%20slaughter/The%20Kept%20Woman.epub)
 - [The Last Widow](https://github.com/pirate-barbosa/ebooks/blob/main/karin%20slaughter/The%20Last%20Widow.epub)
-- The Silent Wife
+- [The Silent Wife](https://github.com/pirate-barbosa/ebooks/blob/main/karin%20slaughter/The%20Silent%20Wife.epub)
 - [After That Night](https://github.com/pirate-barbosa/ebooks/blob/main/karin%20slaughter/After%20That%20Night.epub)
 - [This Is Why We Lied](https://github.com/pirate-barbosa/ebooks/blob/main/karin%20slaughter/This%20is%20Why%20We%20Lied.epub)
 
