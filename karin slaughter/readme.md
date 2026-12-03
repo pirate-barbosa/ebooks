@@ -3,9 +3,9 @@
 ### Will Trent Series
 - Triptych
 - Fractured
-- Undone
-- Broken
-- Fallen
+- [Undone](https://github.com/pirate-barbosa/ebooks/blob/main/karin%20slaughter/Undone.epub)
+- [Broken](https://github.com/pirate-barbosa/ebooks/blob/main/karin%20slaughter/Broken.epub)
+- [Fallen](https://github.com/pirate-barbosa/ebooks/blob/main/karin%20slaughter/Fallen.epub)
 - [Criminal](https://github.com/pirate-barbosa/ebooks/blob/main/karin%20slaughter/Criminal.epub)
 - Unseen
 - [The Kept Woman](https://github.com/pirate-barbosa/ebooks/blob/main/karin%20slaughter/The%20Kept%20Woman.epub)
