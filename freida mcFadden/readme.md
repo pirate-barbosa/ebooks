@@ -37,3 +37,5 @@
 - Death Row (Short Story, 2025)
 - [The Intruder](https://github.com/pirate-barbosa/ebooks/blob/main/freida%20mcFadden/The%20Intruder.epub)
 - Dear Debbie (2026)
+- The Divorce (2026)
+- The Witch (2026)
