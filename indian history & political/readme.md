@@ -12,6 +12,8 @@
 - [How the BJP Wins](https://github.com/pirate-barbosa/ebooks/blob/main/indian%20history%20%26%20political/How%20the%20BJP%20Wins.epub) — Prasanth Jha
 - [India After Gandhi](https://github.com/pirate-barbosa/ebooks/blob/main/indian%20history%20%26%20political/India%20After%20Gandhi.epub) — Ramachandra Guha
 - [India Conquered](https://github.com/pirate-barbosa/ebooks/blob/main/indian%20history%20%26%20political/India%20Conquered.epub) — Jon Wilson
+- [India that is Bharat](https://github.com/pirate-barbosa/ebooks/blob/main/indian%20history%20%26%20political/India%20that%20is%20Bharat.epub) — J. Sai Deepak
+- [India, Bharat and Pakistan](https://github.com/pirate-barbosa/ebooks/blob/main/indian%20history%20%26%20political/India%2C%20Bharat%20and%20Pakistan.epub) — J. Sai Deepak
 - [Indias First Dictatorship - The Emergency, 1975-77](https://github.com/pirate-barbosa/ebooks/blob/main/indian%20history%20%26%20political/Indias%20First%20Dictatorship%20-%20The%20Emergency%2C%201975-77.epub) — Christophe Jaffrelot & Pratinav Anil
 - [Jugalbandi - The BJP Before Modi](https://github.com/pirate-barbosa/ebooks/blob/main/indian%20history%20%26%20political/Jugalbandi%20-%20The%20BJP%20Before%20Modi.epub) — Vinay Sitapati
 - [Kautilyanomics](https://github.com/pirate-barbosa/ebooks/blob/main/indian%20history%20%26%20political/Kautilyanomics.epub) — Sriram Balasubramanian
