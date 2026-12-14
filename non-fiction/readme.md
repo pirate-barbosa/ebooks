@@ -49,4 +49,5 @@
 - [Unrestricted Warfare](https://github.com/pirate-barbosa/ebooks/blob/main/non-fiction/Unrestricted%20Warfare.epub) — Qiao Liang and Wang Xiangsui
 - [The Venture Hacks Bible](https://github.com/pirate-barbosa/ebooks/blob/main/non-fiction/Venture%20Hacks%20Bible.epub) — Babak Nivi, Naval Ravikant 
 - [War Without Rules](https://github.com/pirate-barbosa/ebooks/blob/main/non-fiction/War%20Without%20Rules.epub) — Robert Spalding
+- [Why Nations Fail](https://github.com/pirate-barbosa/ebooks/blob/main/non-fiction/Why%20Nations%20Fail.epub) — Daron Acemoglu, James Robinson
 - [Zero to One](https://github.com/pirate-barbosa/ebooks/blob/main/non-fiction/Zero%20to%20One.epub) — Peter Thiel
