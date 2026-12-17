@@ -2,16 +2,16 @@
 
 ### Perry Mason Series
 
-- The Case of the Velvet Claws
-- The Case of the Sulky Girl
-- The Case of the Lucky Legs
-- The Case of the Howling Dog
-- The Case of the Curious Bride
-- The Case of the Counterfeit Eye
-- The Case of the Caretaker's Cat
-- The Case of the Sleepwalker's Niece
-- The Case of the Stuttering Bishop
-- The Case of the Dangerous Dowager
+- [The Case of the Velvet Claws](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Velvet%20Claws.epub)
+- [The Case of the Sulky Girl](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Sulky%20Girl.epub)
+- [The Case of the Lucky Legs](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Lucky%20Legs.epub)
+- [The Case of the Howling Dog](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Howling%20Dog.epub)
+- [The Case of the Curious Bride](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Curious%20Bride.epub)
+- [The Case of the Counterfeit Eye](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Counterfeit%20Eye.epub)
+- [The Case of the Caretaker's Cat](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Caretakers%20Cat.epub)
+- [The Case of the Sleepwalker's Niece](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Sleepwalkers%20Niece.epub)
+- [The Case of the Stuttering Bishop](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20Of%20The%20Stuttering%20Bishop.epub)
+- [The Case of the Dangerous Dowager](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Dangerous%20Dowager.epub)
 - The Case of the Lame Canary
 - The Case of the Substitute Face
 - The Case of the Shoplifter's Shoe
