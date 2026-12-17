@@ -42,7 +42,7 @@
 - [The Case of the Angry Mourner](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Angry%20Mourner.epub)
 - [The Case of the Moth-Eaten Mink](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Moth-Eaten%20Mink.epub)
 - [The Case of the Grinning Gorilla](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Grinning%20Gorilla.epub)
-- The Case of the Hesitant Hostess
+- [The Case of the Hesitant Hostess](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Hesitant%20Hostess.epub)
 - The Case of the Green-Eyed Sister
 - The Case of the Fugitive Nurse
 - The Case of the Runaway Corpse
