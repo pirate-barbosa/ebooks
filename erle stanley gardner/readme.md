@@ -47,10 +47,10 @@
 - [The Case of the Fugitive Nurse](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Fugitive%20Nurse.epub)
 - [The Case of the Runaway Corpse](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Runaway%20Corpse.epub)
 - [The Case of the Restless Redhead](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Restless%20Redhead.epub)
-- The Case of the Sun Bather's Diary
-- The Case of the Glamorous Ghost
-- The Case of the Nervous Accomplice
-- The Case of the Terrified Typist
+- [The Case of the Sun Bather's Diary](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Sun%20Bathers%20Diary.epub)
+- [The Case of the Glamorous Ghost](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Glamorous%20Ghost.epub)
+- [The Case of the Nervous Accomplice](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Nervous%20Accomplice.epub)
+- [The Case of the Terrified Typist](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Terrified%20Typist.epub)
 - The Case of the Gilded Lily
 - The Case of the Demure Defendant
 - The Case of The Screaming Woman
