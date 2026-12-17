@@ -43,10 +43,10 @@
 - [The Case of the Moth-Eaten Mink](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Moth-Eaten%20Mink.epub)
 - [The Case of the Grinning Gorilla](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Grinning%20Gorilla.epub)
 - [The Case of the Hesitant Hostess](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Hesitant%20Hostess.epub)
-- The Case of the Green-Eyed Sister
-- The Case of the Fugitive Nurse
-- The Case of the Runaway Corpse
-- The Case of the Restless Redhead
+- [The Case of the Green-Eyed Sister](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Green-Eyed%20Sister.epub)
+- [The Case of the Fugitive Nurse](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Fugitive%20Nurse.epub)
+- [The Case of the Runaway Corpse](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Runaway%20Corpse.epub)
+- [The Case of the Restless Redhead](https://github.com/pirate-barbosa/ebooks/blob/main/erle%20stanley%20gardner/The%20Case%20of%20the%20Restless%20Redhead.epub)
 - The Case of the Sun Bather's Diary
 - The Case of the Glamorous Ghost
 - The Case of the Nervous Accomplice
