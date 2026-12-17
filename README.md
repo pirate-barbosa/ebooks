@@ -7,6 +7,7 @@
 - [Arthur Conan Doyle](https://github.com/pirate-barbosa/ebooks/tree/main/arthur%20conan%20doyle)
 - [Blake Crouch](https://github.com/pirate-barbosa/ebooks/tree/main/blake%20crouch)
 - [Colin Dexter](https://github.com/pirate-barbosa/ebooks/tree/main/colin%20dexter)
+- [Erle Stanley Gardner](https://github.com/pirate-barbosa/ebooks/tree/main/erle%20stanley%20gardner)
 - [Harini Nagendra](https://github.com/pirate-barbosa/ebooks/tree/main/harini%20nagendra)
 - [Karin Slaughter](https://github.com/pirate-barbosa/ebooks/tree/main/karin%20slaughter)
 - [Keigo Higashino](https://github.com/pirate-barbosa/ebooks/tree/main/keigo%20higashino)
