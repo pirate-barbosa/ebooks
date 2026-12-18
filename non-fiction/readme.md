@@ -44,6 +44,7 @@
 - [The World for Sale](https://github.com/pirate-barbosa/ebooks/blob/main/non-fiction/The%20World%20for%20Sale.epub) — Javier Blas & Jack farchy
 - [The World in Turnmoil](https://github.com/pirate-barbosa/ebooks/blob/main/non-fiction/The%20World%20in%20Turmoil.epub) — John Andrews
 - [The Prize](https://github.com/pirate-barbosa/ebooks/blob/main/non-fiction/The%20prize.epub) — Daniel Yergin
+- [Thinking Strategically](https://github.com/pirate-barbosa/ebooks/blob/main/non-fiction/Thinking%20Strategically.epub) — Avinash K.Dixit, Barry J.Nalebuff
 - [Thinking, Fast and Slow](https://github.com/pirate-barbosa/ebooks/blob/main/non-fiction/Thinking%2C%20Fast%20and%20Slow.epub) — Daniel Kahneman
 - [To the Elephant Graveyard](https://github.com/pirate-barbosa/ebooks/blob/main/non-fiction/To%20the%20Elephant%20Graveyard.epub) — Tarquin Hall
 - [Unrestricted Warfare](https://github.com/pirate-barbosa/ebooks/blob/main/non-fiction/Unrestricted%20Warfare.epub) — Qiao Liang and Wang Xiangsui
