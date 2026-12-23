@@ -12,6 +12,7 @@
 - [Karin Slaughter](https://github.com/pirate-barbosa/ebooks/tree/main/karin%20slaughter)
 - [Keigo Higashino](https://github.com/pirate-barbosa/ebooks/tree/main/keigo%20higashino)
 - [M W Craven](https://github.com/pirate-barbosa/ebooks/tree/main/m%20w%20craven)
+- [Naomi Kuttner](https://github.com/pirate-barbosa/ebooks/tree/main/naomi%20kuttner)
 - [Jacqueline Winspear](https://github.com/pirate-barbosa/ebooks/tree/main/jacqueline%20winspear)
 - [Jennifer Lynn Barnes](https://github.com/pirate-barbosa/ebooks/tree/main/jennifer%20lynn%20barnes)
 - [Lucy Foley](https://github.com/pirate-barbosa/ebooks/tree/main/lucy%20foley)
